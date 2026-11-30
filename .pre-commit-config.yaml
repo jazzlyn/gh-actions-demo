@@ -8,7 +8,7 @@ default_stages:
   - pre-push
 
 repos:
-  # checks pre-commit config for errors
+  # checks this pre-commit config for errors
   - repo: meta
     hooks:
       - id: check-useless-excludes
