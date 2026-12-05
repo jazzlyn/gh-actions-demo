@@ -5,4 +5,4 @@
 "aqua:kubernetes/kubectl" = "1.33.4"
 "aqua:pre-commit/pre-commit" = "4.7.0"
 "aqua:rhysd/actionlint" = "1.7.12"
-"go:github.com/home-operations/flate/cmd/flate" = "v0.8.1"
+"go:github.com/home-operations/flate/cmd/flate" = "v0.8.2"
