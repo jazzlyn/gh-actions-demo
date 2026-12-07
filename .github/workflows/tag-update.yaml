@@ -7,7 +7,7 @@ on:
 jobs:
   integration-tag-update-backend:
     if: ${{ github.event.action == 'integration-nginx' }}
-    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@978a2d903965c76a483acd96122058c7d3efa900" # main
+    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@041888b1ec50bc104ad9b36b8771c71733c0a077" # main
     with:
       runner: '["ubuntu-latest"]'
       value: ${{ github.event.client_payload.tag }}
@@ -22,7 +22,7 @@ jobs:
 
   integration-tag-update-frontend:
     if: ${{ github.event.action == 'integration-nginx' }}
-    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@978a2d903965c76a483acd96122058c7d3efa900" # main
+    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@041888b1ec50bc104ad9b36b8771c71733c0a077" # main
     with:
       runner: '["ubuntu-latest"]'
       value: ${{ github.event.client_payload.tag }}
@@ -37,7 +37,7 @@ jobs:
 
   integration-tag-update-api:
     if: ${{ github.event.action == 'integration-nginx' }}
-    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@978a2d903965c76a483acd96122058c7d3efa900" # main
+    uses: "strg-at/github-workflows/.github/workflows/value-updater-yaml.yaml@041888b1ec50bc104ad9b36b8771c71733c0a077" # main
     with:
       runner: '["ubuntu-latest"]'
       value: ${{ github.event.client_payload.tag }}
